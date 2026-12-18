@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FixAudio 174 — Ремонт автомобильных усилителей и сабвуферов | Магнитогорск и доставка по РФ</title>
+  <meta name="description" content="Ремонт автомобильных усилителей, моноблоков, сабвуферов и динамиков в Магнитогорске и с доставкой СДЭК/Почтой по всей России. Мастер Евгений, опыт 5 лет. Диагностика 0 ₽ при ремонте.">
+  <meta name="theme-color" content="#0B100D">
+  <link rel="preload" href="fonts/exo2-cyr-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/manrope-cyr-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/jbm-cyr-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ══ HEADER ══ -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="FixAudio 174 — на главную">
+        <span class="brand-led" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="2 12 6 12 9 5 13 19 16 12 22 12"></polyline>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">FIXAUDIO <span class="brand-accent">174</span></span>
+          <span class="brand-sub">Магнитогорск · Доставка по РФ</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Разделы сайта">
+        <a href="#bench">Осциллограф</a>
+        <a href="#delivery">Доставка РФ</a>
+        <a href="#prices">Прайс</a>
+        <a href="#works">Платы (12)</a>
+        <a href="#order">Заявка</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-phone" href="tel:+79191135914">+7 (919) 113-59-14</a>
+        <a class="btn btn-signal btn-sm" href="#order">Сдать в ремонт</a>
+        <button class="burger-btn" id="burgerBtn" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="drawer-backdrop" data-close-drawer></div>
+    <div class="drawer-panel">
+      <div class="drawer-top">
+        <span class="mono-tag">FIXAUDIO 174 // МЕНЮ</span>
+        <button class="icon-btn" type="button" data-close-drawer aria-label="Закрыть меню">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 6L6 18M6 6l12 12"></path></svg>
+        </button>
+      </div>
+      <nav class="drawer-links">
+        <a href="#bench" data-close-drawer>01 // Стенд и осциллограф</a>
+        <a href="#delivery" data-close-drawer>02 // Доставка СДЭК и Почтой</a>
+        <a href="#prices" data-close-drawer>03 // Прайс-лист</a>
+        <a href="#works" data-close-drawer>04 // Архив плат и работ</a>
+        <a href="#order" data-close-drawer>05 // Заявка мастеру</a>
+      </nav>
+      <div class="drawer-footer">
+        <a class="drawer-phone" href="tel:+79191135914">+7 (919) 113-59-14</a>
+        <span class="drawer-note">Звонить за час · после 21:00 не отвечаю</span>
+        <a class="btn btn-signal btn-full" href="https://vk.ru/im/convo/-22311568" target="_blank" rel="noopener">Написать в ВК →</a>
+      </div>
+    </div>
+  </div>
+
+  <main>
+
+    <!-- ══ SCREEN 1: HERO — ANODIZED HARDWARE SPLIT ══ -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+
+        <div class="hero-copy" data-enter>
+          <div class="status-strip">
+            <span class="led-dot led-green" aria-hidden="true"></span>
+            <span class="mono-tag">МАГНИТОГОРСК + ПРИЁМ СДЭК / ПОЧТА / ТК ПО ВСЕЙ РФ</span>
+          </div>
+
+          <h1 class="hero-title">Ремонт автоусилителей и&nbsp;сабвуферов на&nbsp;стенде</h1>
+
+          <p class="hero-lead">
+            Мастер Евгений, опыт 5 лет. Восстанавливаем моноблоки, многоканальные усилители и сабвуферы на оригинальных запчастях с проверкой осциллографом под нагрузкой. Принимаем технику лично в Магнитогорске и доставкой из любого региона России.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-signal" href="#bench">
+              <span>Проверить поломку на осциллографе</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+            </a>
+            <a class="btn btn-chassis" href="#order">Рассчитать ремонт и доставку</a>
+          </div>
+
+          <dl class="hero-metrics">
+            <div class="metric-cell">
+              <dt>0 ₽</dt>
+              <dd>Диагностика при согласии на ремонт</dd>
+            </div>
+            <div class="metric-cell">
+              <dt>от 1 500 ₽</dt>
+              <dd>Ремонт усилителя, пайка и замена ключей</dd>
+            </div>
+            <div class="metric-cell">
+              <dt>3–5 дней</dt>
+              <dd>Средний срок · экономия до 70% от нового</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-hardware" data-enter>
+          <div class="chassis-box">
+            <span class="screw screw-tl" aria-hidden="true"></span>
+            <span class="screw screw-tr" aria-hidden="true"></span>
+            <span class="screw screw-bl" aria-hidden="true"></span>
+            <span class="screw screw-br" aria-hidden="true"></span>
+
+            <div class="chassis-bar">
+              <span class="mono-tag mono-green" id="heroBenchTag">BENCH // DL AUDIO GRYPHON PRO 2.2000</span>
+              <span class="mono-tag mono-dim" id="heroBenchSpec">4 ТОРОИДА · 2×2000W</span>
+            </div>
+
+            <div class="chassis-screen">
+              <img
+                id="heroBenchImg"
+                src="img/vk/dl-inside.jpg"
+                alt="Вскрытый усилитель DL Audio Gryphon Pro 2.2000 на рабочем столе мастера"
+                width="1216"
+                height="520"
+                fetchpriority="high"
+              >
+              <div class="screen-telemetry">
+                <span class="tele-pill"><span class="led-dot led-green"></span>V_BUS: 14.42 V</span>
+                <span class="tele-pill" id="heroBenchMode">РЕАЛЬНЫЙ ОБЪЕКТ</span>
+              </div>
+            </div>
+
+            <div class="chassis-switches" role="tablist" aria-label="Реальные платы на верстаке">
+              <button class="hw-switch is-active" type="button" role="tab" aria-selected="true" data-hero-view="0">
+                <span class="sw-led"></span>
+                <span class="sw-label">DL Audio 2.2000</span>
+              </button>
+              <button class="hw-switch" type="button" role="tab" aria-selected="false" data-hero-view="1">
+                <span class="sw-led"></span>
+                <span class="sw-label">Прогар MOSFET</span>
+              </button>
+              <button class="hw-switch" type="button" role="tab" aria-selected="false" data-hero-view="2">
+                <span class="sw-led"></span>
+                <span class="sw-label">SMD IC13 / D27</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ══ SCREEN 2: SIGNATURE FEATURE — LIVE 60FPS CANVAS OSCILLOSCOPE DIAGNOSTIC BENCH ══ -->
+    <section class="bench-section" id="bench">
+      <div class="container">
+        <div class="section-head">
+          <div class="head-left">
+            <span class="mono-tag mono-green">01 // ИНТЕРАКТИВНЫЙ СТЕНД ДИАГНОСТИКИ</span>
+            <h2 class="section-title">Живой осциллограф: выберите&nbsp;симптом усилителя</h2>
+          </div>
+          <p class="section-note">Нажмите на вашу неисправность справа — осциллограф покажет характер сигнала, сработавший индикатор, реальное фото платы и ориентир по цене ремонта.</p>
+        </div>
+
+        <div class="bench-grid">
+
+          <!-- Left: Real-time Oscilloscope Hardware Instrument -->
+          <div class="scope-chassis">
+            <span class="screw screw-tl" aria-hidden="true"></span>
+            <span class="screw screw-tr" aria-hidden="true"></span>
+            <span class="screw screw-bl" aria-hidden="true"></span>
+            <span class="screw screw-br" aria-hidden="true"></span>
+
+            <div class="scope-header">
+              <div class="scope-id">
+                <span class="mono-tag">OSCILLOSCOPE // CH1 + CH2</span>
+                <span class="mono-tag mono-dim" id="scopeModeLabel">FAULT: PROTECT_RAIL</span>
+              </div>
+              <div class="led-rack" aria-label="Индикаторы состояния усилителя">
+                <span class="rack-led is-on-green" id="ledPwr"><i></i>PWR</span>
+                <span class="rack-led is-on-amber" id="ledPrt"><i></i>PROTECT</span>
+                <span class="rack-led" id="ledClip"><i></i>CLIP</span>
+                <span class="rack-led is-on-green" id="ledLoad"><i></i>14.4V</span>
+              </div>
+            </div>
+
+            <div class="scope-display">
+              <canvas id="scopeCanvas" width="760" height="310" aria-label="Экран осциллографа с формой выходного сигнала усилителя"></canvas>
+              <div class="scope-overlay-top">
+                <span id="scopeCh1Readout">CH1: 0.0 V (DC FAULT)</span>
+                <span id="scopeCh2Readout">CH2: SHUTDOWN</span>
+              </div>
+              <div class="scope-overlay-bot">
+                <span id="scopeFreqReadout">1 000 Hz · SINE TEST</span>
+                <span id="scopeGainReadout">GAIN: 72%</span>
+              </div>
+            </div>
+
+            <div class="scope-controls">
+              <label class="dial-control">
+                <span class="mono-tag">GAIN // УРОВЕНЬ</span>
+                <input type="range" id="scopeGainSlider" min="25" max="100" value="72">
+              </label>
+              <label class="dial-control">
+                <span class="mono-tag">TIME/DIV // РАЗВЁРТКА</span>
+                <input type="range" id="scopeTimeSlider" min="1" max="5" step="0.5" value="2.5">
+              </label>
+              <button class="freeze-btn" id="scopeFreezeBtn" type="button" aria-pressed="false">
+                <span class="sw-led"></span>
+                <span>HOLD</span>
+              </button>
+            </div>
+
+            <!-- Live Diagnosis Readout Card with Real Board Photo -->
+            <div class="diag-card" aria-live="polite">
+              <div class="diag-thumb">
+                <img id="diagPhoto" src="img/vk/mosfet-burn.jpg" alt="Сгоревшие силовые транзисторы на плате усилителя" width="994" height="1320">
+              </div>
+              <div class="diag-body">
+                <div class="diag-meta">
+                  <span class="mono-tag mono-amber" id="diagPrice">РЕМОНТ ОТ 1 500 ₽ · ДИАГНОСТИКА 0 ₽</span>
+                </div>
+                <h3 class="diag-title" id="diagTitle">Пробой ключей БП или выходного каскада</h3>
+                <p class="diag-cause" id="diagCause"></p>
+                <p class="diag-fix" id="diagFix"></p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: 5 Real Symptom Selector Switches -->
+          <div class="symptom-panel">
+            <div class="symptom-head">
+              <span class="mono-tag mono-dim">ВЫБЕРИТЕ СИМПТОМ ПОЛОМКИ</span>
+              <span class="mono-tag mono-green">5 РЕЖИМОВ</span>
+            </div>
+
+            <div class="symptom-list" role="tablist" aria-label="Симптомы неисправности усилителя">
+              <button class="sym-btn is-active" type="button" role="tab" aria-selected="true" data-sym="0">
+                <span class="sym-num">01</span>
+                <span class="sym-copy">
+                  <strong>Горит PROTECT / уходит в защиту</strong>
+                  <span>Включается и сразу в красную лампу или не запускается</span>
+                </span>
+                <span class="sym-tag tag-amber">PRT</span>
+              </button>
+
+              <button class="sym-btn" type="button" role="tab" aria-selected="false" data-sym="1">
+                <span class="sym-num">02</span>
+                <span class="sym-copy">
+                  <strong>Клиппинг, хрип, потеря мощности</strong>
+                  <span>Рвёт звук на громкости, перегрев или протёрта катушка саба</span>
+                </span>
+                <span class="sym-tag tag-amber">CLIP</span>
+              </button>
+
+              <button class="sym-btn" type="button" role="tab" aria-selected="false" data-sym="2">
+                <span class="sym-num">03</span>
+                <span class="sym-copy">
+                  <strong>Фон, треск, наводки, пропадает звук</strong>
+                  <span>Реагирует на кочки, окисления от влаги под сиденьем</span>
+                </span>
+                <span class="sym-tag">NOISE</span>
+              </button>
+
+              <button class="sym-btn" type="button" role="tab" aria-selected="false" data-sym="3">
+                <span class="sym-num">04</span>
+                <span class="sym-copy">
+                  <strong>Молчит один канал или пропали ВЧ</strong>
+                  <span>Выгорел SMD-драйвер плеча или катушка динамика / твитера</span>
+                </span>
+                <span class="sym-tag">CH2 OFF</span>
+              </button>
+
+              <button class="sym-btn" type="button" role="tab" aria-selected="false" data-sym="4">
+                <span class="sym-num">05</span>
+                <span class="sym-copy">
+                  <strong>Норма после ремонта (прогон на стенде)</strong>
+                  <span>Чистая синусоида без клипа под эквивалентом нагрузки</span>
+                </span>
+                <span class="sym-tag tag-green">OK</span>
+              </button>
+            </div>
+
+            <button class="btn btn-signal btn-full" type="button" id="applySymptomBtn">
+              <span>Отправить этот симптом Евгению →</span>
+            </button>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ SCREEN 3: DELIVERY ACROSS RUSSIA («С ДОСТАВКОЙ») + MAGNITOGORSK ══ -->
+    <section class="delivery-section" id="delivery">
+      <div class="container">
+        <div class="section-head">
+          <div class="head-left">
+            <span class="mono-tag mono-amber">02 // МАГНИТОГОРСК И ВСЯ РОССИЯ</span>
+            <h2 class="section-title">Принимаем с доставкой СДЭК, Почтой&nbsp;и&nbsp;ТК</h2>
+          </div>
+
+          <div class="mode-toggle" role="tablist" aria-label="Способ передачи техники">
+            <button class="mode-btn is-active" type="button" role="tab" aria-selected="true" data-deliv-mode="rf">Из другого города (РФ)</button>
+            <button class="mode-btn" type="button" role="tab" aria-selected="false" data-deliv-mode="mgn">Лично в Магнитогорске</button>
+          </div>
+        </div>
+
+        <ol class="steps-grid" id="deliverySteps">
+          <!-- Populated by app.js -->
+        </ol>
+
+        <div class="delivery-banner">
+          <div class="banner-col">
+            <span class="mono-tag mono-green">КАК УПАКОВАТЬ УСИЛИТЕЛЬ В ДОСТАВКУ</span>
+            <p>Оберните корпус в 3–4 слоя пупырчатой плёнки, защитите углы и RCA-разъёмы плотным картоном, вложите внутрь записку с вашим именем и контактом ВК/телефоном.</p>
+          </div>
+          <div class="banner-col banner-rules">
+            <span class="mono-tag mono-amber">ВАЖНЫЕ УСЛОВИЯ ПРИЁМА</span>
+            <p>Приезд и отправку согласуем заранее в ЛС или по телефону <strong>+7 (919) 113-59-14</strong> (звонить за час, <strong>после 21:00 не отвечаю</strong>). Готовую технику храним бесплатно 14 дней.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ SCREEN 4: HONEST PRICE LIST + REAL BRANDS ══ -->
+    <section class="price-section" id="prices">
+      <div class="container">
+        <div class="section-head">
+          <div class="head-left">
+            <span class="mono-tag mono-green">03 // ЧЕСТНЫЙ ПРАЙС-ЛИСТ</span>
+            <h2 class="section-title">Стоимость ремонта и&nbsp;перемотки</h2>
+          </div>
+          <p class="section-note">Точную цену называем после диагностики до начала пайки. В 90% случаев ремонт обходится до 70% дешевле покупки новой техники.</p>
+        </div>
+
+        <div class="price-grid">
+          <div class="price-card price-featured">
+            <div class="price-top">
+              <span class="mono-tag mono-green">ДИАГНОСТИКА НА СТЕНДЕ</span>
+              <strong class="price-val">0 ₽</strong>
+            </div>
+            <p>Бесплатно в случае ремонта. При отказе или нецелесообразности восстановления — от 400 до 1 200 ₽.</p>
+          </div>
+
+          <div class="price-card">
+            <div class="price-top">
+              <span class="mono-tag">АВТОУСИЛИТЕЛИ И МОНОБЛОКИ</span>
+              <strong class="price-val">от 1 500 ₽</strong>
+            </div>
+            <p>Пайка, замена MOSFET-ключей, SMD-элементов, конденсаторов, ремонт БП, восстановление дорожек и снятие защиты PROTECT.</p>
+          </div>
+
+          <div class="price-card">
+            <div class="price-top">
+              <span class="mono-tag">САБВУФЕР — ЗАМЕНА КАТУШКИ</span>
+              <strong class="price-val">от 2 000 ₽</strong>
+            </div>
+            <p>Замена звуковой катушки (+ стоимость запчастей), чистка магнитного зазора, точная центровка и проклейка.</p>
+          </div>
+
+          <div class="price-card">
+            <div class="price-top">
+              <span class="mono-tag">ПЕРЕМОТКА САБВУФЕРА</span>
+              <strong class="price-val">от 2 500 ₽</strong>
+            </div>
+            <p>Перемотка медью или алюминием с контролем сопротивления после каждого слоя и сушкой для полимеризации лака.</p>
+          </div>
+
+          <div class="price-card">
+            <div class="price-top">
+              <span class="mono-tag">ДИНАМИКИ И ТВИТЕРЫ</span>
+              <strong class="price-val">от 800 ₽</strong>
+            </div>
+            <p>Замена катушки динамика, диффузора, подводящих проводов, подвеса или купола твитера (+ стоимость запчастей).</p>
+          </div>
+
+          <div class="price-card">
+            <div class="price-top">
+              <span class="mono-tag">НАСТРОЙКА И ТЮНИНГ</span>
+              <strong class="price-val">по оценке</strong>
+            </div>
+            <p>Проверка системы осциллографом на клиппинг, настройка уровней и задержек, доработка усилителей под запас мощности.</p>
+          </div>
+        </div>
+
+        <div class="brands-rail">
+          <span class="mono-tag mono-dim">МАРКИ ИЗ РЕАЛЬНЫХ РАБОТ:</span>
+          <div class="brands-list">
+            <span>DL Audio</span>
+            <span>FOCAL</span>
+            <span>MAGNUM</span>
+            <span>УРАЛ</span>
+            <span>DLS</span>
+            <span>Pride</span>
+            <span>Machete</span>
+            <span>Alphard Hannibal</span>
+            <span>Dynamic State</span>
+            <span>E.O.S.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ SCREEN 5: 12 REAL PCB & BENCH WORKS (ASYMMETRIC HARDWARE BENTO + LIGHTBOX) ══ -->
+    <section class="works-section" id="works">
+      <div class="container">
+        <div class="section-head">
+          <div class="head-left">
+            <span class="mono-tag mono-green">04 // РЕАЛЬНЫЕ ПЛАТЫ И ВЕРСТАК</span>
+            <h2 class="section-title">Фотографии ремонтов без&nbsp;стоков</h2>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Фильтр выполненных работ">
+            <button class="filter-btn is-active" type="button" role="tab" aria-selected="true" data-filter="all">Все (12)</button>
+            <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="pcb">Платы и пайка (5)</button>
+            <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="amps">Усилители (4)</button>
+            <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="subs">Сабвуферы (3)</button>
+          </div>
+        </div>
+
+        <div class="works-grid" id="worksGrid">
+          <!-- Populated by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ SCREEN 6: INTERACTIVE REPAIR & SHIPPING BRIEF → VK ══ -->
+    <section class="order-section" id="order">
+      <div class="container">
+        <div class="section-head">
+          <div class="head-left">
+            <span class="mono-tag mono-amber">05 // БЫСТРАЯ ОЦЕНКА И ДОСТАВКА</span>
+            <h2 class="section-title">Оформите заявку мастеру в&nbsp;ВК</h2>
+          </div>
+          <p class="section-note">Выберите параметры за 20 секунд — соберём готовое сообщение для Евгения с ориентиром по цене и способом отправки.</p>
+        </div>
+
+        <div class="order-grid">
+
+          <!-- Left: Controls -->
+          <div class="order-controls">
+            <div class="order-block">
+              <div class="block-head">
+                <span class="mono-tag mono-green">01</span>
+                <h3>Что нужно отремонтировать</h3>
+              </div>
+              <div class="chip-grid" data-group="device">
+                <button class="chip is-active" type="button" data-val="Автоусилитель / моноблок">Автоусилитель / моноблок</button>
+                <button class="chip" type="button" data-val="Сабвуфер">Сабвуфер</button>
+                <button class="chip" type="button" data-val="Динамик / твитер">Динамик / твитер</button>
+                <button class="chip" type="button" data-val="Активный сабвуфер (под сиденье)">Активный сабвуфер</button>
+              </div>
+            </div>
+
+            <div class="order-block">
+              <div class="block-head">
+                <span class="mono-tag mono-green">02</span>
+                <h3>Симптом неисправности</h3>
+              </div>
+              <div class="chip-grid" data-group="symptom">
+                <button class="chip is-active" type="button" data-val="Горит PROTECT / не включается">Горит PROTECT / защита</button>
+                <button class="chip" type="button" data-val="Клиппинг, хрип, потеря мощности">Хрип / искажения</button>
+                <button class="chip" type="button" data-val="Фон, треск, наводки, пропадает звук">Фон / пропадает звук</button>
+                <button class="chip" type="button" data-val="Сгорела или протёрта катушка / молчит канал">Катушка / молчит канал</button>
+              </div>
+            </div>
+
+            <div class="order-block">
+              <div class="block-head">
+                <span class="mono-tag mono-green">03</span>
+                <h3>Как передаёте технику</h3>
+              </div>
+              <div class="chip-grid" data-group="shipping">
+                <button class="chip is-active" type="button" data-val="Доставка СДЭК / Почтой / ТК из другого города">СДЭК / Почта / ТК (по РФ)</button>
+                <button class="chip" type="button" data-val="Привезу лично в Магнитогорске">Лично в Магнитогорске</button>
+              </div>
+            </div>
+
+            <div class="order-block">
+              <div class="block-head">
+                <span class="mono-tag mono-green">04</span>
+                <h3>Модель и ваш город</h3>
+              </div>
+              <label>
+                <span class="sr-only">Модель усилителя или сабвуфера и город отправки</span>
+                <input
+                  type="text"
+                  id="orderModelInput"
+                  class="hw-input"
+                  placeholder="Например: DL Audio Gryphon Pro 2.2000, отправка из Челябинска"
+                  maxlength="160"
+                >
+              </label>
+            </div>
+          </div>
+
+          <!-- Right: Anodized Live Ticket -->
+          <aside class="ticket-chassis">
+            <span class="screw screw-tl" aria-hidden="true"></span>
+            <span class="screw screw-tr" aria-hidden="true"></span>
+            <span class="screw screw-bl" aria-hidden="true"></span>
+            <span class="screw screw-br" aria-hidden="true"></span>
+
+            <div class="ticket-head">
+              <span class="mono-tag">ЗАЯВКА // FIXAUDIO 174</span>
+              <span class="ticket-status"><span class="led-dot led-green"></span>ГОТОВА</span>
+            </div>
+
+            <div class="ticket-est">
+              <div>
+                <span class="mono-tag mono-dim">ОРИЕНТИР ПО ПРАЙСУ</span>
+                <strong id="ticketPrice">от 1 500 ₽</strong>
+              </div>
+              <div>
+                <span class="mono-tag mono-dim">СРЕДНИЙ СРОК</span>
+                <strong>3–5 дней</strong>
+              </div>
+            </div>
+
+            <pre class="ticket-text" id="ticketPreview"></pre>
+
+            <div class="ticket-btns">
+              <a class="btn btn-signal btn-full" id="sendVkBtn" href="https://vk.ru/im/convo/-22311568" target="_blank" rel="noopener">
+                <span>Скопировать и написать Евгению в ВК →</span>
+              </a>
+              <button class="btn btn-chassis btn-full" id="copyBtn" type="button">
+                <span id="copyBtnText">Скопировать текст заявки</span>
+              </button>
+            </div>
+
+            <div class="ticket-contacts">
+              <a href="tel:+79191135914">+7 (919) 113-59-14</a>
+              <a href="https://www.avito.ru/magnitogorsk/predlozheniya_uslug/remont_avtomobilnyh_usiliteley_i_sabvuferov_4261634930" target="_blank" rel="noopener">Профиль на Авито ↗</a>
+            </div>
+
+            <p class="ticket-note">
+              Диагностика 0 ₽ в случае ремонта. Звонить за час до приезда, после 21:00 телефон не отвечает — в ВК можно писать в любое время.
+            </p>
+          </aside>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ══ FOOTER ══ -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <span class="brand-name">FIXAUDIO <span class="brand-accent">174</span></span>
+        <p>Ремонт автомобильных усилителей, моноблоков, сабвуферов и динамиков. Мастер Евгений (опыт 5 лет) — Магнитогорск и доставка СДЭК / Почтой / ТК по всей России.</p>
+      </div>
+
+      <div class="footer-col">
+        <span class="mono-tag mono-dim">КОНТАКТЫ МАСТЕРА</span>
+        <a class="footer-phone" href="tel:+79191135914">+7 (919) 113-59-14</a>
+        <span class="footer-muted">Звонить за час · после 21:00 не отвечаю</span>
+        <a class="footer-link" href="https://vk.ru/fixaudio_174" target="_blank" rel="noopener">Группа ВК · vk.ru/fixaudio_174</a>
+        <a class="footer-link" href="https://www.avito.ru/magnitogorsk/predlozheniya_uslug/remont_avtomobilnyh_usiliteley_i_sabvuferov_4261634930" target="_blank" rel="noopener">Объявление на Авито ↗</a>
+      </div>
+
+      <div class="footer-col">
+        <span class="mono-tag mono-dim">НАПРАВЛЕНИЯ</span>
+        <span class="footer-muted">Ремонт моноблоков и усилителей (от 1 500 ₽)</span>
+        <span class="footer-muted">Замена и перемотка катушек сабвуферов</span>
+        <span class="footer-muted">Приём из регионов СДЭКом, Почтой и ТК</span>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© FixAudio 174 · Все фото плат и стенда — реальные работы из сообщества vk.ru/fixaudio_174</span>
+      <a href="#top">Наверх ↑</a>
+    </div>
+  </footer>
+
+  <!-- ══ LIGHTBOX ══ -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="lbTitle">
+    <div class="lb-backdrop" data-lb-close></div>
+    <div class="lb-shell">
+      <div class="lb-bar">
+        <span class="mono-tag" id="lbCounter">01 / 12</span>
+        <div class="lb-nav">
+          <button class="icon-btn" type="button" id="lbPrev" aria-label="Предыдущая работа">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 18l-6-6 6-6"></path></svg>
+          </button>
+          <button class="icon-btn" type="button" id="lbNext" aria-label="Следующая работа">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 18l6-6-6-6"></path></svg>
+          </button>
+          <button class="icon-btn" type="button" data-lb-close aria-label="Закрыть просмотр">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 6L6 18M6 6l12 12"></path></svg>
+          </button>
+        </div>
+      </div>
+      <div class="lb-body">
+        <div class="lb-media">
+          <img id="lbImg" src="" alt="">
+        </div>
+        <div class="lb-info">
+          <span class="mono-tag mono-green" id="lbCat"></span>
+          <h3 id="lbTitle"></h3>
+          <p id="lbDesc"></p>
+          <div class="lb-specs">
+            <div><span class="mono-tag mono-dim">УЗЕЛ</span><strong id="lbNode"></strong></div>
+            <div><span class="mono-tag mono-dim">ОРИЕНТИР</span><strong id="lbPrice"></strong></div>
+          </div>
+          <button class="btn btn-signal btn-full" type="button" id="lbOrderBtn">Отправить похожую поломку в расчёт →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
